@@ -12,11 +12,13 @@ main { max-width: 720px; margin: auto; padding: 48px 24px; line-height: 1.65; }
 h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 30px 0; }
 h2 { font-size: 1.27rem; margin-top: 32px; }
 a { color: #51409c; overflow-wrap: anywhere; }
-nav { margin-top: 44px; padding-top: 20px; border-top: 1px solid #ddd7eb; display: flex; flex-wrap: wrap; gap: 20px; }
+.language-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.language-nav [aria-current="page"] { font-weight: 650; }
+main > nav { margin-top: 44px; padding-top: 20px; border-top: 1px solid #ddd7eb; display: flex; flex-wrap: wrap; gap: 20px; }
 </style>
 </head>
 <body><main>
-<div class="brand">Free Mind</div>
+<div class="language-nav" role="navigation" aria-label="Язык"><span class="brand">Free Mind</span><a href="privacy.html" hreflang="ru" aria-current="page">Русский</a><a href="privacy-en.html" hreflang="en" lang="en">English</a></div>
 <h1>Политика конфиденциальности Free Mind</h1>
 <p>Версия приложения 1.0 для iOS.</p>
 <h2>Хранение данных</h2>
